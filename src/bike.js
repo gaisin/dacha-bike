@@ -20,14 +20,15 @@ export function hit(e, n, r = 0.3) {
   for (const c of g[1]) { const x = e - c[0], y = n - c[1], d = Math.hypot(x, y); if (d < r + c[2]) return [x / (d || 1), y / (d || 1), r + c[2] - d]; } return null;
 }
 
-export const START = { e: 26.9, n: 101.5, yaw: -(180 + 21) * Math.PI / 180 };
+export const START = (([e, n]) => ({ e, n, yaw: -203 * Math.PI / 180 }))(pl(-1.5, 18.6));
+export const ENTRY = { e: 26.9, n: 101.5, yaw: -(180 + 21) * Math.PI / 180 };
 
 export class Ride {
   constructor() { Object.assign(this, { e: START.e, n: START.n, yaw: START.yaw, v: 0, st: 0, y: height(START.e, START.n), pitch: 0, roll: 0, auto: null, off: 0, bump: 0, hits: 0, dist: 0 }); }
   reset() { Object.assign(this, { e: START.e, n: START.n, yaw: START.yaw, v: 0, st: 0, auto: null }); }
   step(dt, inp) {
     let gas = inp.gas, turn = inp.turn, max = inp.fast ? 9.5 : 5.2; if (gas || turn) this.auto = null;
-    if (this.auto) { const A = this.auto, p = A.path[A.i], dx = p[0] - this.e, dn = p[1] - this.n, d = Math.hypot(dx, dn); if (d < 1.4) { A.i += 1; if (A.i >= A.path.length) this.auto = A.loop ? { ...A, i: 0 } : null; } let e = Math.atan2(-dx, dn) - this.yaw; e = Math.atan2(Math.sin(e), Math.cos(e)); turn = clamp(e * 2.6, -1.8, 1.8); max = Math.abs(e) > 0.45 ? 1.8 : 4.4; gas = this.v < max ? 1 : -0.4; }
+    if (this.auto) { const A = this.auto, p = A.path[A.i], dx = p[0] - this.e, dn = p[1] - this.n, d = Math.hypot(dx, dn); if (d < 1.4) { A.i += 1; if (A.i >= A.path.length) this.auto = A.loop ? { path: A.loop, i: 0, loop: A.loop } : null; } let e = Math.atan2(-dx, dn) - this.yaw; e = Math.atan2(Math.sin(e), Math.cos(e)); turn = clamp(e * 2.6, -1.8, 1.8); max = Math.abs(e) > 0.45 ? 1.8 : 4.4; gas = this.v < max ? 1 : -0.4; }
     const s = -Math.sin(this.yaw), c = Math.cos(this.yaw), hf = ground(this.e + s * 0.55, this.n + c * 0.55), hb = ground(this.e - s * 0.5, this.n - c * 0.5), slope = (hf - hb) / 1.05, off = smooth01(field(F.road, this.e, this.n) / 0.6);
     max *= 1 - 0.45 * off; if (gas > 0) this.v += (this.v < 0 ? 5 : 2.5 * Math.max(0, 1 - this.v / max)) * dt; else if (gas < 0) this.v -= (this.v > 0.1 ? 5.5 : 1.3) * dt; this.v -= Math.sign(this.v) * Math.min(Math.abs(this.v), (0.32 + this.v * this.v * 0.012 + off * 0.9 * Math.min(1, Math.abs(this.v))) * dt); this.v = clamp(this.v - clamp(slope, -0.3, 0.3) * 3 * dt, -1.4, 11);
     this.st += (turn - this.st) * Math.min(1, dt * 6.5); const grip = Math.min(1, Math.abs(this.v) / 1.3); this.yaw += this.st * grip * (1.7 - Math.min(1, Math.abs(this.v) / 9) * 0.95) * Math.sign(this.v || 1) * dt;
@@ -36,17 +37,19 @@ export class Ride {
     const y = (hf + hb) / 2; this.y += (y - this.y) * Math.min(1, dt * 16); this.pitch += (Math.atan(slope) - this.pitch) * Math.min(1, dt * 7); this.roll += (this.st * grip * clamp(this.v / 8, 0, 1) * 0.26 - this.roll) * Math.min(1, dt * 5); this.off = off;
   }
 
-  toYard() {
-    const w = id => ROADS.find(r => r.id === id).p, path = [...[...w('street').slice(1, 9)].reverse(), ...w('street2').slice(0, 3), [-44.5, -181], [-49.5, -188], [-57, -187.7], ...w('line7w').slice(1, 7), pl(-1.6, 18.0), pl(-3.0, 15.6), pl(-3.3, 13), pl(-3.9, 9.4), pl(-4.3, 7.2), pl(-4.35, 5), pl(-4.4, 0), pl(-4.4, -5), pl(-4.4, -9.6), pl(-4.3, -11)];
-    let bi = 0, bd = 1e9; path.forEach((p, i) => { const d = Math.hypot(p[0] - this.e, p[1] - this.n); if (d < bd) { bd = d; bi = i; } }); this.auto = { path, i: Math.min(bi + 1, path.length - 1), loop: 0 };
+  way() {
+    const w = id => ROADS.find(r => r.id === id).p; return [...[...w('street').slice(1, 9)].reverse(), ...w('street2').slice(0, 3), [-44.5, -181], [-49.5, -188], [-57, -187.7], ...w('line7w').slice(1, 7), pl(-1.6, 18.0), pl(-3.0, 15.6), pl(-3.3, 13), pl(-3.9, 9.4), pl(-4.3, 7.2), pl(-4.35, 5), pl(-4.4, 0), pl(-4.4, -5), pl(-4.4, -9.6), pl(-4.3, -11)];
   }
+  near(path) { let bi = 0, bd = 1e9; path.forEach((p, i) => { const d = Math.hypot(p[0] - this.e, p[1] - this.n); if (d < bd) { bd = d; bi = i; } }); return bi; }
+  toYard() { const path = this.way(); this.auto = { path, i: Math.min(this.near(path) + 1, path.length - 1), loop: null }; }
 
   tour() {
     const stops = [[16, 60], [0, 0], [-15, -62], [-26, -107], [-31, -127], [-47, -189], [-57, -233], [-62.6, -253.2], [-80.6, -315.5], [-279.5, -265.5], [-265.5, -201], [-446, -155], [-433, -91], [-250, -138.6], [-232.3, -74.5], [-436, -15], [-257.9, 67.6], [-192.4, 49.6], [-215.2, -11.4], [-352, 26], [-215.2, -11.4], [-92, -43.2], [-15, -62], [0, 0], [-82, 21], [-192.4, 49.6], [-215.2, -11.4], [-232.3, -74.5], [-119, -105], [-31, -127], [-47, -189], [-226, -143], [-250, -138.6], [-265.5, -201], [-62.6, -253.2], [-57, -233], [-47, -189], [-31, -127], [-26, -107], [-15, -62], [0, 0], [16, 60], [-72, 84], [-184, 114], [-72, 84], [16, 60], [25.5, 101]], path = [stops[0]];
     for (let i = 0; i + 1 < stops.length; i++) { const [a, b] = [stops[i], stops[i + 1]]; let m = 1e9, w = null; for (const r of ROADS) { const A = polyDist(...a, r.p), B = polyDist(...b, r.p); if (A[0] + B[0] < m) { m = A[0] + B[0]; w = [r.p, A[2], B[2]]; } } let s = 0; const inner = w[0].map((p, k) => { if (k) s += Math.hypot(p[0] - w[0][k - 1][0], p[1] - w[0][k - 1][1]); return [s, p]; }).filter(([q]) => q > Math.min(w[1], w[2]) + 2 && q < Math.max(w[1], w[2]) - 2).map(q => q[1]); if (w[1] > w[2]) inner.reverse(); path.push(...inner, b); }
-    let bi = 0, bd = 1e9; path.forEach((p, i) => { const d = Math.hypot(p[0] - this.e, p[1] - this.n); if (d < bd - 0.5) { bd = d; bi = i; } }); this.auto = { path, i: bi, loop: 1 };
+    let bi = 0, bd = 1e9; path.forEach((p, i) => { const d = Math.hypot(p[0] - this.e, p[1] - this.n); if (d < bd - 0.5) { bd = d; bi = i; } }); this.auto = { path, i: bi, loop: path };
   }
-  autopilot() { const w = id => ROADS.find(r => r.id === id).p, s = w('street').slice(1, 9), out = [...s].reverse(), W = w('line10w').slice(0, 4), E = w('line10e').slice(0, 4), S = s.slice(0, 3).reverse(), cr = 5, up = [s[3], s[4], s[5], s[6], s[7], [25.5, 101], [27.5, 104]]; const path = [...out.slice(0, cr), ...W, ...[...W].reverse(), ...E, ...[...E].reverse(), ...S, ...[...S].reverse(), ...up]; let bi = 0, bd = 1e9; path.slice(0, 6).forEach((p, i) => { const d = Math.hypot(p[0] - this.e, p[1] - this.n) + (i ? 0 : 0); if (d < bd) { bd = d; bi = i; } }); this.auto = { path, i: Math.min(bi + 1, path.length - 1), loop: 1 }; }
+
+  autopilot() { const SOUTH = 7, w = id => ROADS.find(r => r.id === id).p, s = w('street').slice(1, 9), out = [...s].reverse(), W = w('line10w').slice(0, 4), E = w('line10e').slice(0, 4), S = s.slice(0, 3).reverse(), cr = 5, up = [s[3], s[4], s[5], s[6], s[7], [25.5, 101], [27.5, 104]]; const path = [...out.slice(0, cr), ...W, ...[...W].reverse(), ...E, ...[...E].reverse(), ...S, ...[...S].reverse(), ...up], way = this.way(), k = this.near(way); this.auto = k > SOUTH ? { path: [...way.slice(SOUTH, k + 1).reverse(), ...up], i: 0, loop: path } : { path, i: this.near(path.slice(0, 6)) + 1, loop: path }; }
 }
 const smooth01 = x => { x = clamp(x, 0, 1); return x * x * (3 - 2 * x); };
 

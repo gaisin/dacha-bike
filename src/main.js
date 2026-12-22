@@ -11,7 +11,7 @@ import { buildProps, bollardMat } from './props.js';
 import { buildYard, yardMats } from './yard.js';
 import { createSky } from './sky.js';
 import { createVeg } from './veg.js';
-import { Ride, buildBike, robot, hit, START } from './bike.js';
+import { Ride, buildBike, robot, hit, ENTRY } from './bike.js';
 import { Sound } from './audio.js';
 
 const Q = new URLSearchParams(location.search), $ = id => document.getElementById(id), T0 = performance.now(), log = [];
@@ -102,7 +102,7 @@ const D = Math.PI / 180;
 window.__app = {
   G, scene, cam, renderer, post, shadow, queue, get chunks() { return chunks; }, ride, log, robot, hit, pl, toPl, THREE, V, look, get sky() { return sky; }, get veg() { return veg; }, get fps() { const a = [...ft].sort((x, y) => x - y); return a.length ? { avg: +(1000 * a.length / a.reduce((x, y) => x + y)).toFixed(1), p95ms: +a[Math.floor(a.length * 0.95)].toFixed(1), dpr, calls: renderer.info.render.calls, tris: renderer.info.render.triangles } : null; }, get ready() { return ready; }, set dpr(v) { dpr = v; size(); }, resetFps() { ft = []; },
   pano(where, az) { const P = PANO[where]; free = { p: V(P.p[0], height(...P.p) + P.h, -P.p[1]), pitch: (-4 - P.tilt) * D, yaw: -az * D, fov: 60 }; draw(0.016, true); },
-  at(e, n, h, az, pitch, fov = 50, bk) { free = { p: V(e, height(e, n) + h, -n), pitch: pitch * D, yaw: -az * D, fov, bike: bk }; draw(0.016, true); }, back() { free = null; }, yard(u, v, h, az, pitch, fov, bk) { const p = pl(u, v); this.at(p[0], p[1], h, az, pitch, fov, bk); }, put(u, v, yaw) { const p = pl(u, v); Object.assign(ride, { e: p[0], n: p[1], yaw: -yaw * D, v: 0, st: 0, auto: null, y: height(...p) }); }, draw, start() { $('go').click(); }, st, toSt,
+  at(e, n, h, az, pitch, fov = 50, bk) { free = { p: V(e, height(e, n) + h, -n), pitch: pitch * D, yaw: -az * D, fov, bike: bk }; draw(0.016, true); }, back() { free = null; }, yard(u, v, h, az, pitch, fov, bk) { const p = pl(u, v); this.at(p[0], p[1], h, az, pitch, fov, bk); }, put(u, v, yaw) { const p = pl(u, v); Object.assign(ride, { e: p[0], n: p[1], yaw: -yaw * D, v: 0, st: 0, auto: null, y: height(...p) }); }, draw, start() { $('go').click(); }, entry() { Object.assign(ride, ENTRY, { v: 0, st: 0, auto: null, y: height(ENTRY.e, ENTRY.n) }); }, st, toSt,
   gpu() { const gl = renderer.getContext(), b = new Uint8Array(4), a = performance.now(); for (let i = 0; i < 20; i++) { draw(0.016); gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, b); } return +((performance.now() - a) / 20).toFixed(1); },
 };
 init().catch(fail);
