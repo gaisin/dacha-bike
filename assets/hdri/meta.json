@@ -1,0 +1,100 @@
+{
+  "sky_a": {
+    "id": "lonely_road_afternoon_puresky",
+    "name": "Lonely Road Afternoon (Pure Sky)",
+    "source": "Poly Haven",
+    "url": "https://polyhaven.com/a/lonely_road_afternoon_puresky",
+    "license": "CC0 1.0",
+    "authors": {
+      "Dimitrios Savva": "Photography",
+      "Jarod Guest": "Processing"
+    },
+    "hdr": "sky_a_2k.hdr",
+    "jpg": "sky_a_8k.jpg",
+    "jpg_note": "Poly Haven tonemapped JPG, 8192x4096, sRGB",
+    "sun_u": 0.6001,
+    "sun_v": 0.4492,
+    "sun_elevation_deg": 9.14,
+    "peak_luminance": 144100,
+    "sky_mean_luminance": 0.5126,
+    "sky_mean_rgb": [
+      0.3523,
+      0.5403,
+      0.7105
+    ],
+    "sun_1deg": {
+      "irradiance_normal": 8.682,
+      "irradiance_normal_rgb": [
+        10.25,
+        8.507,
+        5.813
+      ],
+      "share_of_upper_hemisphere_flux": 0.7112
+    },
+    "sun_5deg": {
+      "irradiance_normal": 8.999,
+      "irradiance_normal_rgb": [
+        10.6,
+        8.821,
+        6.034
+      ],
+      "share_of_upper_hemisphere_flux": 0.7372,
+      "share_of_horizontal_irradiance": 0.5881
+    },
+    "horizontal_irradiance_total": 2.417,
+    "horizontal_irradiance_without_sun": 0.9956
+  },
+  "sky_b": {
+    "id": "hilly_terrain_01_puresky",
+    "name": "Hilly Terrain 01 (Pure Sky)",
+    "source": "Poly Haven",
+    "url": "https://polyhaven.com/a/hilly_terrain_01_puresky",
+    "license": "CC0 1.0",
+    "authors": {
+      "Jarod Guest": "Sky edits",
+      "Sergej Majboroda": "Original"
+    },
+    "hdr": "sky_b_2k.hdr",
+    "jpg": "sky_b_8k.jpg",
+    "jpg_note": "Poly Haven tonemapped JPG, 8192x4096, sRGB",
+    "sun_u": 0.5998,
+    "sun_v": 0.4367,
+    "sun_elevation_deg": 11.39,
+    "peak_luminance": 25550,
+    "sky_mean_luminance": 0.8405,
+    "sky_mean_rgb": [
+      0.714,
+      0.8704,
+      0.9174
+    ],
+    "sun_1deg": {
+      "irradiance_normal": 2.334,
+      "irradiance_normal_rgb": [
+        2.93,
+        2.301,
+        0.8983
+      ],
+      "share_of_upper_hemisphere_flux": 0.2935
+    },
+    "sun_5deg": {
+      "irradiance_normal": 2.689,
+      "irradiance_normal_rgb": [
+        3.43,
+        2.635,
+        1.04
+      ],
+      "share_of_upper_hemisphere_flux": 0.3382,
+      "share_of_horizontal_irradiance": 0.2098
+    },
+    "horizontal_irradiance_total": 2.542,
+    "horizontal_irradiance_without_sun": 2.009
+  },
+  "conventions": {
+    "sun_u": "horizontal position in the image, 0 = left edge, 1 = right edge",
+    "sun_v": "vertical position, 0 = top (zenith), 0.5 = horizon",
+    "threejs_direction": "three.js equirect lookup: u = atan2(dir.z, dir.x)/(2*PI) + 0.5, so with phi = (sun_u - 0.5)*2*PI the direction is (cos(el)*cos(phi), sin(el), cos(el)*sin(phi))",
+    "units": "relative scene-linear units of the file; luminance = 0.2126R + 0.7152G + 0.0722B",
+    "sky_mean": "solid-angle mean over the upper hemisphere without the 5 degree disc around the sun",
+    "sun_Ndeg": "integral of radiance over solid angle within N degrees of the sun centre"
+  }
+}

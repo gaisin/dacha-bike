@@ -1,0 +1,34 @@
+{
+  "id": "sakura_bark",
+  "name": "Sakura Bark",
+  "source": "Poly Haven",
+  "url": "https://polyhaven.com/a/sakura_bark",
+  "license": "CC0 1.0",
+  "authors": [
+    "Charlotte Baglioni"
+  ],
+  "size_m": [
+    1.6,
+    1.6
+  ],
+  "size_source": "polyhaven dimensions",
+  "avg_srgb": [
+    125,
+    107,
+    90
+  ],
+  "avg_hex": "#7d6b5a",
+  "avg_note": "average taken in linear light",
+  "maps": [
+    "color",
+    "normal",
+    "rough",
+    "ao",
+    "disp"
+  ],
+  "normal": "OpenGL (Y+)",
+  "resolution": [
+    2048,
+    2048
+  ]
+}

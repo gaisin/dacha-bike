@@ -1,0 +1,35 @@
+{
+  "id": "rust_coarse_01",
+  "name": "Rust Coarse 01",
+  "source": "Poly Haven",
+  "url": "https://polyhaven.com/a/rust_coarse_01",
+  "license": "CC0 1.0",
+  "authors": [
+    "Dimitrios Savva",
+    "Rico Cilliers"
+  ],
+  "size_m": [
+    2.2,
+    2.2
+  ],
+  "size_source": "polyhaven dimensions",
+  "avg_srgb": [
+    102,
+    60,
+    34
+  ],
+  "avg_hex": "#663c22",
+  "avg_note": "average taken in linear light",
+  "maps": [
+    "color",
+    "normal",
+    "rough",
+    "ao",
+    "disp"
+  ],
+  "normal": "OpenGL (Y+)",
+  "resolution": [
+    2048,
+    2048
+  ]
+}

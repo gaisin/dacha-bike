@@ -1,0 +1,34 @@
+{
+  "id": "Concrete046",
+  "name": "Concrete 046",
+  "source": "ambientCG",
+  "url": "https://ambientcg.com/a/Concrete046",
+  "license": "CC0 1.0",
+  "authors": [
+    "Lennart Demes (ambientCG)"
+  ],
+  "size_m": [
+    2.4,
+    2.4
+  ],
+  "size_source": "ambientCG dimensionX/Y, cm",
+  "method": "PBRApproximated",
+  "avg_srgb": [
+    205,
+    206,
+    186
+  ],
+  "avg_hex": "#cdceba",
+  "avg_note": "average taken in linear light",
+  "maps": [
+    "color",
+    "normal",
+    "rough",
+    "disp"
+  ],
+  "normal": "OpenGL (Y+)",
+  "resolution": [
+    2048,
+    2048
+  ]
+}

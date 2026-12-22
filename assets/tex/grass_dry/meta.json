@@ -1,0 +1,34 @@
+{
+  "id": "withered_grass",
+  "name": "Withered Grass",
+  "source": "Poly Haven",
+  "url": "https://polyhaven.com/a/withered_grass",
+  "license": "CC0 1.0",
+  "authors": [
+    "Charlotte Baglioni"
+  ],
+  "size_m": [
+    2,
+    2
+  ],
+  "size_source": "polyhaven dimensions",
+  "avg_srgb": [
+    175,
+    151,
+    125
+  ],
+  "avg_hex": "#af977d",
+  "avg_note": "average taken in linear light",
+  "maps": [
+    "color",
+    "normal",
+    "rough",
+    "ao",
+    "disp"
+  ],
+  "normal": "OpenGL (Y+)",
+  "resolution": [
+    2048,
+    2048
+  ]
+}

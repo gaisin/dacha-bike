@@ -1,0 +1,34 @@
+{
+  "id": "bark_willow_02",
+  "name": "Bark Willow 02",
+  "source": "Poly Haven",
+  "url": "https://polyhaven.com/a/bark_willow_02",
+  "license": "CC0 1.0",
+  "authors": [
+    "Charlotte Baglioni"
+  ],
+  "size_m": [
+    2.15,
+    2.15
+  ],
+  "size_source": "polyhaven dimensions",
+  "avg_srgb": [
+    136,
+    122,
+    109
+  ],
+  "avg_hex": "#887a6d",
+  "avg_note": "average taken in linear light",
+  "maps": [
+    "color",
+    "normal",
+    "rough",
+    "ao",
+    "disp"
+  ],
+  "normal": "OpenGL (Y+)",
+  "resolution": [
+    2048,
+    2048
+  ]
+}

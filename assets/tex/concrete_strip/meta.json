@@ -1,0 +1,36 @@
+{
+  "id": "concrete_wall_007",
+  "name": "Concrete Wall 007",
+  "source": "Poly Haven",
+  "url": "https://polyhaven.com/a/concrete_wall_007",
+  "license": "CC0 1.0",
+  "authors": [
+    "Dario Barresi",
+    "Rico Cilliers",
+    "Charlotte Baglioni"
+  ],
+  "size_m": [
+    2.16,
+    2.16
+  ],
+  "size_source": "polyhaven dimensions",
+  "avg_srgb": [
+    139,
+    130,
+    111
+  ],
+  "avg_hex": "#8b826f",
+  "avg_note": "average taken in linear light",
+  "maps": [
+    "color",
+    "normal",
+    "rough",
+    "ao",
+    "disp"
+  ],
+  "normal": "OpenGL (Y+)",
+  "resolution": [
+    2048,
+    2048
+  ]
+}

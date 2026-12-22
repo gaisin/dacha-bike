@@ -1,0 +1,34 @@
+{
+  "id": "beam_wall_01",
+  "name": "Beam Wall 01",
+  "source": "Poly Haven",
+  "url": "https://polyhaven.com/a/beam_wall_01",
+  "license": "CC0 1.0",
+  "authors": [
+    "Rob Tuytel"
+  ],
+  "size_m": [
+    1,
+    1
+  ],
+  "size_source": "polyhaven dimensions",
+  "avg_srgb": [
+    143,
+    134,
+    111
+  ],
+  "avg_hex": "#8f866f",
+  "avg_note": "average taken in linear light",
+  "maps": [
+    "color",
+    "normal",
+    "rough",
+    "ao",
+    "disp"
+  ],
+  "normal": "OpenGL (Y+)",
+  "resolution": [
+    2048,
+    2048
+  ]
+}

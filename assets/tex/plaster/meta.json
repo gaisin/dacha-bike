@@ -1,0 +1,34 @@
+{
+  "id": "plastered_wall",
+  "name": "Plastered Wall",
+  "source": "Poly Haven",
+  "url": "https://polyhaven.com/a/plastered_wall",
+  "license": "CC0 1.0",
+  "authors": [
+    "Amal Kumar"
+  ],
+  "size_m": [
+    2,
+    2
+  ],
+  "size_source": "polyhaven dimensions",
+  "avg_srgb": [
+    176,
+    168,
+    157
+  ],
+  "avg_hex": "#b0a89d",
+  "avg_note": "average taken in linear light",
+  "maps": [
+    "color",
+    "normal",
+    "rough",
+    "ao",
+    "disp"
+  ],
+  "normal": "OpenGL (Y+)",
+  "resolution": [
+    2048,
+    2048
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "asbestos_sheet_02",
+  "name": "Asbestos Sheet 02",
+  "source": "Poly Haven",
+  "url": "https://polyhaven.com/a/asbestos_sheet_02",
+  "license": "CC0 1.0",
+  "authors": [
+    "Amal Kumar"
+  ],
+  "size_m": [
+    1.8,
+    1.8
+  ],
+  "size_source": "polyhaven dimensions",
+  "avg_srgb": [
+    116,
+    107,
+    100
+  ],
+  "avg_hex": "#746b64",
+  "avg_note": "average taken in linear light",
+  "maps": [
+    "color",
+    "normal",
+    "rough",
+    "ao",
+    "disp"
+  ],
+  "normal": "OpenGL (Y+)",
+  "resolution": [
+    2048,
+    2048
+  ]
+}

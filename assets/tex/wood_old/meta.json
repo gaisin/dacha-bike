@@ -1,0 +1,34 @@
+{
+  "id": "brown_planks_03",
+  "name": "Brown Planks 03",
+  "source": "Poly Haven",
+  "url": "https://polyhaven.com/a/brown_planks_03",
+  "license": "CC0 1.0",
+  "authors": [
+    "Rob Tuytel"
+  ],
+  "size_m": [
+    1,
+    1
+  ],
+  "size_source": "polyhaven dimensions",
+  "avg_srgb": [
+    114,
+    106,
+    96
+  ],
+  "avg_hex": "#726a60",
+  "avg_note": "average taken in linear light",
+  "maps": [
+    "color",
+    "normal",
+    "rough",
+    "ao",
+    "disp"
+  ],
+  "normal": "OpenGL (Y+)",
+  "resolution": [
+    2048,
+    2048
+  ]
+}

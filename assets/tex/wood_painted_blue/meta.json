@@ -1,0 +1,34 @@
+{
+  "id": "blue_painted_planks",
+  "name": "Blue Painted Planks",
+  "source": "Poly Haven",
+  "url": "https://polyhaven.com/a/blue_painted_planks",
+  "license": "CC0 1.0",
+  "authors": [
+    "Rob Tuytel"
+  ],
+  "size_m": [
+    1,
+    1
+  ],
+  "size_source": "polyhaven dimensions",
+  "avg_srgb": [
+    92,
+    108,
+    110
+  ],
+  "avg_hex": "#5c6c6e",
+  "avg_note": "average taken in linear light",
+  "maps": [
+    "color",
+    "normal",
+    "rough",
+    "ao",
+    "disp"
+  ],
+  "normal": "OpenGL (Y+)",
+  "resolution": [
+    2048,
+    2048
+  ]
+}

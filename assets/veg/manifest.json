@@ -1,0 +1,735 @@
+{
+ "units": "m",
+ "up": "y",
+ "alphaCutoff": 0.45,
+ "plants": {
+  "bush_1": {
+   "file": "assets/veg/bush_1.glb",
+   "role": "bush",
+   "texture_set": "willow",
+   "height": 1.614,
+   "width": 1.967,
+   "size": [
+    1.967,
+    1.621,
+    1.939
+   ],
+   "min_y": -0.007,
+   "tris": {
+    "LOD0": 4999,
+    "LOD1": 1250,
+    "LOD2": 359
+   },
+   "mean_color": "#776e51",
+   "opaque_share": 0.77,
+   "sources": [
+    "shrub_02"
+   ]
+  },
+  "bush_2": {
+   "file": "assets/veg/bush_2.glb",
+   "role": "bush",
+   "texture_set": "herb",
+   "height": 1.555,
+   "width": 2.056,
+   "size": [
+    1.531,
+    1.553,
+    2.056
+   ],
+   "min_y": 0.002,
+   "tris": {
+    "LOD0": 6000,
+    "LOD1": 1500,
+    "LOD2": 420
+   },
+   "mean_color": "#697a43",
+   "opaque_share": 0.87,
+   "sources": [
+    "shrub_01"
+   ]
+  },
+  "bush_3": {
+   "file": "assets/veg/bush_3.glb",
+   "role": "bush",
+   "texture_set": "twig_lilac",
+   "height": 1.842,
+   "width": 1.972,
+   "size": [
+    1.972,
+    1.845,
+    1.867
+   ],
+   "min_y": -0.004,
+   "tris": {
+    "LOD0": 3080,
+    "LOD1": 984,
+    "LOD2": 414
+   },
+   "mean_color": "#4e6214",
+   "opaque_share": 0.42,
+   "sources": [
+    "LeafSet004",
+    "shrub_01"
+   ]
+  },
+  "flower_white_1": {
+   "file": "assets/veg/flower_white_1.glb",
+   "role": "flower_white",
+   "texture_set": "white",
+   "height": 0.797,
+   "width": 0.508,
+   "size": [
+    0.508,
+    0.797,
+    0.453
+   ],
+   "min_y": 0,
+   "tris": {
+    "LOD0": 780,
+    "LOD1": 208,
+    "LOD2": 72
+   },
+   "mean_color": "#535d32",
+   "opaque_share": 0.63,
+   "sources": [
+    "flower_heliophila",
+    "fern_02",
+    "LeafSet025",
+    "nettle_plant"
+   ]
+  },
+  "flower_white_2": {
+   "file": "assets/veg/flower_white_2.glb",
+   "role": "flower_white",
+   "texture_set": "white",
+   "height": 0.945,
+   "width": 0.46,
+   "size": [
+    0.38,
+    0.945,
+    0.46
+   ],
+   "min_y": 0,
+   "tris": {
+    "LOD0": 440,
+    "LOD1": 130,
+    "LOD2": 42
+   },
+   "mean_color": "#5a633b",
+   "opaque_share": 0.71,
+   "sources": [
+    "flower_heliophila",
+    "fern_02",
+    "LeafSet025",
+    "nettle_plant"
+   ]
+  },
+  "flower_white_3": {
+   "file": "assets/veg/flower_white_3.glb",
+   "role": "flower_white",
+   "texture_set": "white",
+   "height": 0.429,
+   "width": 0.486,
+   "size": [
+    0.486,
+    0.429,
+    0.373
+   ],
+   "min_y": 0,
+   "tris": {
+    "LOD0": 899,
+    "LOD1": 239,
+    "LOD2": 80
+   },
+   "mean_color": "#6c6b48",
+   "opaque_share": 0.52,
+   "sources": [
+    "flower_heliophila",
+    "fern_02",
+    "LeafSet025",
+    "nettle_plant"
+   ]
+  },
+  "grass_1": {
+   "file": "assets/veg/grass_1.glb",
+   "role": "grass",
+   "texture_set": "grass",
+   "height": 0.192,
+   "width": 0.274,
+   "size": [
+    0.258,
+    0.195,
+    0.274
+   ],
+   "min_y": -0.004,
+   "tris": {
+    "LOD0": 380,
+    "LOD1": 95,
+    "LOD2": 34
+   },
+   "mean_color": "#5b5d2c",
+   "opaque_share": 0.83,
+   "sources": [
+    "grass_medium_01"
+   ]
+  },
+  "grass_2": {
+   "file": "assets/veg/grass_2.glb",
+   "role": "grass",
+   "texture_set": "grass",
+   "height": 0.211,
+   "width": 0.252,
+   "size": [
+    0.252,
+    0.209,
+    0.243
+   ],
+   "min_y": 0.001,
+   "tris": {
+    "LOD0": 260,
+    "LOD1": 66,
+    "LOD2": 24
+   },
+   "mean_color": "#595d27",
+   "opaque_share": 0.79,
+   "sources": [
+    "grass_medium_01"
+   ]
+  },
+  "grass_3": {
+   "file": "assets/veg/grass_3.glb",
+   "role": "grass",
+   "texture_set": "grass",
+   "height": 0.163,
+   "width": 0.321,
+   "size": [
+    0.321,
+    0.151,
+    0.292
+   ],
+   "min_y": 0.011,
+   "tris": {
+    "LOD0": 400,
+    "LOD1": 100,
+    "LOD2": 40
+   },
+   "mean_color": "#5a5b2a",
+   "opaque_share": 0.68,
+   "sources": [
+    "grass_medium_01"
+   ]
+  },
+  "grass_4": {
+   "file": "assets/veg/grass_4.glb",
+   "role": "grass",
+   "texture_set": "grass",
+   "height": 0.298,
+   "width": 0.278,
+   "size": [
+    0.278,
+    0.303,
+    0.278
+   ],
+   "min_y": -0.005,
+   "tris": {
+    "LOD0": 400,
+    "LOD1": 102,
+    "LOD2": 44
+   },
+   "mean_color": "#5c6032",
+   "opaque_share": 0.82,
+   "sources": [
+    "grass_medium_01"
+   ]
+  },
+  "grass_tall_1": {
+   "file": "assets/veg/grass_tall_1.glb",
+   "role": "grass_tall",
+   "texture_set": "grass_dry",
+   "height": 0.813,
+   "width": 0.626,
+   "size": [
+    0.626,
+    0.813,
+    0.609
+   ],
+   "min_y": 0,
+   "tris": {
+    "LOD0": 400,
+    "LOD1": 110,
+    "LOD2": 34
+   },
+   "mean_color": "#918865",
+   "opaque_share": 0.62,
+   "sources": [
+    "grass_medium_02",
+    "Foliage002"
+   ]
+  },
+  "grass_tall_2": {
+   "file": "assets/veg/grass_tall_2.glb",
+   "role": "grass_tall",
+   "texture_set": "grass_dry",
+   "height": 0.774,
+   "width": 0.556,
+   "size": [
+    0.556,
+    0.774,
+    0.433
+   ],
+   "min_y": 0,
+   "tris": {
+    "LOD0": 380,
+    "LOD1": 100,
+    "LOD2": 32
+   },
+   "mean_color": "#968862",
+   "opaque_share": 0.73,
+   "sources": [
+    "grass_medium_02",
+    "grass_medium_01",
+    "Foliage002"
+   ]
+  },
+  "grass_tall_3": {
+   "file": "assets/veg/grass_tall_3.glb",
+   "role": "grass_tall",
+   "texture_set": "grass_dry",
+   "height": 0.847,
+   "width": 0.599,
+   "size": [
+    0.599,
+    0.847,
+    0.531
+   ],
+   "min_y": 0,
+   "tris": {
+    "LOD0": 380,
+    "LOD1": 108,
+    "LOD2": 58
+   },
+   "mean_color": "#907f5a",
+   "opaque_share": 0.7,
+   "sources": [
+    "grass_medium_01",
+    "Foliage002"
+   ]
+  },
+  "ground_leafy_1": {
+   "file": "assets/veg/ground_leafy_1.glb",
+   "role": "ground_leafy",
+   "texture_set": "dock",
+   "height": 0.182,
+   "width": 0.609,
+   "size": [
+    0.461,
+    0.198,
+    0.609
+   ],
+   "min_y": -0.016,
+   "tris": {
+    "LOD0": 419,
+    "LOD1": 110,
+    "LOD2": 36
+   },
+   "mean_color": "#4b5427",
+   "opaque_share": 0.9,
+   "sources": [
+    "weed_plant_02"
+   ]
+  },
+  "ground_leafy_2": {
+   "file": "assets/veg/ground_leafy_2.glb",
+   "role": "ground_leafy",
+   "texture_set": "dock",
+   "height": 0.297,
+   "width": 0.516,
+   "size": [
+    0.488,
+    0.313,
+    0.516
+   ],
+   "min_y": -0.016,
+   "tris": {
+    "LOD0": 699,
+    "LOD1": 180,
+    "LOD2": 56
+   },
+   "mean_color": "#4b5426",
+   "opaque_share": 0.92,
+   "sources": [
+    "weed_plant_02"
+   ]
+  },
+  "ground_leafy_3": {
+   "file": "assets/veg/ground_leafy_3.glb",
+   "role": "ground_leafy",
+   "texture_set": "dandelion",
+   "height": 0.094,
+   "width": 0.216,
+   "size": [
+    0.183,
+    0.106,
+    0.216
+   ],
+   "min_y": -0.013,
+   "tris": {
+    "LOD0": 380,
+    "LOD1": 100,
+    "LOD2": 44
+   },
+   "mean_color": "#555d24",
+   "opaque_share": 0.85,
+   "sources": [
+    "dandelion_01"
+   ]
+  },
+  "ground_leafy_4": {
+   "file": "assets/veg/ground_leafy_4.glb",
+   "role": "ground_leafy",
+   "texture_set": "dandelion",
+   "height": 0.085,
+   "width": 0.299,
+   "size": [
+    0.299,
+    0.088,
+    0.293
+   ],
+   "min_y": -0.002,
+   "tris": {
+    "LOD0": 240,
+    "LOD1": 64,
+    "LOD2": 30
+   },
+   "mean_color": "#525b20",
+   "opaque_share": 0.73,
+   "sources": [
+    "dandelion_01"
+   ]
+  },
+  "vine_1": {
+   "file": "assets/veg/vine_1.glb",
+   "role": "vine",
+   "texture_set": "vine",
+   "height": 1.81,
+   "width": 1.798,
+   "size": [
+    1.798,
+    1.826,
+    0.183
+   ],
+   "min_y": -0.016,
+   "tris": {
+    "LOD0": 3599,
+    "LOD1": 898,
+    "LOD2": 270
+   },
+   "mean_color": "#435126",
+   "opaque_share": 0.79,
+   "sources": [
+    "LeafSet023",
+    "shrub_01"
+   ]
+  },
+  "vine_2": {
+   "file": "assets/veg/vine_2.glb",
+   "role": "vine",
+   "texture_set": "vine",
+   "height": 1.955,
+   "width": 1.537,
+   "size": [
+    1.537,
+    1.971,
+    0.242
+   ],
+   "min_y": -0.016,
+   "tris": {
+    "LOD0": 3199,
+    "LOD1": 798,
+    "LOD2": 240
+   },
+   "mean_color": "#485b23",
+   "opaque_share": 0.69,
+   "sources": [
+    "LeafSet010",
+    "shrub_01"
+   ]
+  },
+  "vine_3": {
+   "file": "assets/veg/vine_3.glb",
+   "role": "vine",
+   "texture_set": "vine",
+   "height": 0.946,
+   "width": 1.326,
+   "size": [
+    1.326,
+    0.946,
+    0.179
+   ],
+   "min_y": 0,
+   "tris": {
+    "LOD0": 2599,
+    "LOD1": 650,
+    "LOD2": 190
+   },
+   "mean_color": "#465128",
+   "opaque_share": 0.72,
+   "sources": [
+    "LeafSet023",
+    "shrub_01"
+   ]
+  },
+  "weed_1": {
+   "file": "assets/veg/weed_1.glb",
+   "role": "weed",
+   "texture_set": "nettle",
+   "height": 0.982,
+   "width": 0.654,
+   "size": [
+    0.654,
+    0.981,
+    0.62
+   ],
+   "min_y": 0.002,
+   "tris": {
+    "LOD0": 2400,
+    "LOD1": 618,
+    "LOD2": 170
+   },
+   "mean_color": "#4f582c",
+   "opaque_share": 0.69,
+   "sources": [
+    "nettle_plant"
+   ]
+  },
+  "weed_2": {
+   "file": "assets/veg/weed_2.glb",
+   "role": "weed",
+   "texture_set": "herb",
+   "height": 1.055,
+   "width": 0.721,
+   "size": [
+    0.721,
+    1.054,
+    0.66
+   ],
+   "min_y": 0.001,
+   "tris": {
+    "LOD0": 2099,
+    "LOD1": 520,
+    "LOD2": 150
+   },
+   "mean_color": "#6e743c",
+   "opaque_share": 0.59,
+   "sources": [
+    "shrub_03",
+    "nettle_plant"
+   ]
+  },
+  "weed_3": {
+   "file": "assets/veg/weed_3.glb",
+   "role": "weed",
+   "texture_set": "herb",
+   "height": 0.822,
+   "width": 0.901,
+   "size": [
+    0.81,
+    0.822,
+    0.901
+   ],
+   "min_y": 0,
+   "tris": {
+    "LOD0": 2300,
+    "LOD1": 560,
+    "LOD2": 160
+   },
+   "mean_color": "#817f5a",
+   "opaque_share": 0.92,
+   "sources": [
+    "shrub_04"
+   ]
+  },
+  "weed_4": {
+   "file": "assets/veg/weed_4.glb",
+   "role": "weed",
+   "texture_set": "herb",
+   "height": 1.087,
+   "width": 0.833,
+   "size": [
+    0.833,
+    1.084,
+    0.809
+   ],
+   "min_y": 0.003,
+   "tris": {
+    "LOD0": 2500,
+    "LOD1": 620,
+    "LOD2": 180
+   },
+   "mean_color": "#69773e",
+   "opaque_share": 0.62,
+   "sources": [
+    "shrub_01",
+    "shrub_03"
+   ]
+  }
+ },
+ "trees": {
+  "tree_1": {
+   "file": "assets/veg/tree_1.glb",
+   "role": "tree",
+   "kind": "лиственное, яблоня",
+   "texture_set": "twig_apple",
+   "height": 4.969,
+   "width": 4.883,
+   "size": [
+    3.482,
+    4.973,
+    4.883
+   ],
+   "min_y": -0.004,
+   "tris": {
+    "LOD0_leaves": 23072,
+    "LOD0_wood": 9000,
+    "LOD1_leaves": 5200,
+    "LOD1_wood": 1699
+   },
+   "mean_color": "#50652f",
+   "opaque_share": 0.32,
+   "sources": [
+    "tree_small_02"
+   ]
+  },
+  "tree_2": {
+   "file": "assets/veg/tree_2.glb",
+   "role": "tree",
+   "kind": "ель 8 м",
+   "texture_set": "twig_spruce",
+   "height": 8.822,
+   "width": 5.559,
+   "size": [
+    5.342,
+    8.822,
+    5.559
+   ],
+   "min_y": 0,
+   "tris": {
+    "LOD0_leaves": 31208,
+    "LOD0_wood": 5000,
+    "LOD1_leaves": 6024,
+    "LOD1_wood": 899
+   },
+   "mean_color": "#2f3e23",
+   "opaque_share": 0.35,
+   "sources": [
+    "fir_sapling_medium"
+   ]
+  },
+  "tree_3": {
+   "file": "assets/veg/tree_3.glb",
+   "role": "tree",
+   "kind": "ель 5.5 м",
+   "texture_set": "twig_spruce",
+   "height": 5.852,
+   "width": 4.478,
+   "size": [
+    4.478,
+    5.852,
+    4.204
+   ],
+   "min_y": 0,
+   "tris": {
+    "LOD0_leaves": 24808,
+    "LOD0_wood": 3399,
+    "LOD1_leaves": 5424,
+    "LOD1_wood": 698
+   },
+   "mean_color": "#2f3e23",
+   "opaque_share": 0.35,
+   "sources": [
+    "fir_sapling_medium"
+   ]
+  }
+ },
+ "twigs": {
+  "twig_apple": {
+   "file": "assets/veg/twig_apple.webp",
+   "normal": "assets/veg/twig_apple_n.webp",
+   "use": "яблоня, вишня",
+   "grid": [
+    2,
+    2
+   ],
+   "stem": "середина нижнего края клетки",
+   "cell_size_m": 0.3,
+   "mean_color": "#4e602d",
+   "coverage": 0.26
+  },
+  "twig_birch": {
+   "file": "assets/veg/twig_birch.webp",
+   "normal": "assets/veg/twig_birch_n.webp",
+   "use": "берёза, осина",
+   "grid": [
+    2,
+    2
+   ],
+   "stem": "середина нижнего края клетки",
+   "cell_size_m": 0.28,
+   "mean_color": "#586627",
+   "coverage": 0.24
+  },
+  "twig_maple": {
+   "file": "assets/veg/twig_maple.webp",
+   "normal": "assets/veg/twig_maple_n.webp",
+   "use": "клён",
+   "grid": [
+    2,
+    2
+   ],
+   "stem": "середина нижнего края клетки",
+   "cell_size_m": 0.4,
+   "mean_color": "#465819",
+   "coverage": 0.3
+  },
+  "twig_lilac": {
+   "file": "assets/veg/twig_lilac.webp",
+   "normal": "assets/veg/twig_lilac_n.webp",
+   "use": "сирень и похожие кусты",
+   "grid": [
+    2,
+    2
+   ],
+   "stem": "середина нижнего края клетки",
+   "cell_size_m": 0.32,
+   "mean_color": "#4c6211",
+   "coverage": 0.25
+  },
+  "twig_spruce": {
+   "file": "assets/veg/twig_spruce.webp",
+   "normal": "assets/veg/twig_spruce_n.webp",
+   "use": "ель",
+   "grid": [
+    2,
+    2
+   ],
+   "stem": "середина нижнего края клетки",
+   "cell_size_m": 0.42,
+   "mean_color": "#2b3b20",
+   "coverage": 0.27
+  },
+  "twig_spruce_dry": {
+   "file": "assets/veg/twig_spruce_dry.webp",
+   "normal": "assets/veg/twig_spruce_dry_n.webp",
+   "use": "ель, часть хвои рыжая",
+   "grid": [
+    2,
+    2
+   ],
+   "stem": "середина нижнего края клетки",
+   "cell_size_m": 0.42,
+   "mean_color": "#3a391d",
+   "coverage": 0.26
+  }
+ }
+}

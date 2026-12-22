@@ -1,0 +1,34 @@
+{
+  "id": "forrest_ground_01",
+  "name": "Forest Ground 01",
+  "source": "Poly Haven",
+  "url": "https://polyhaven.com/a/forrest_ground_01",
+  "license": "CC0 1.0",
+  "authors": [
+    "Rob Tuytel"
+  ],
+  "size_m": [
+    2,
+    2
+  ],
+  "size_source": "polyhaven dimensions",
+  "avg_srgb": [
+    147,
+    137,
+    98
+  ],
+  "avg_hex": "#938962",
+  "avg_note": "average taken in linear light",
+  "maps": [
+    "color",
+    "normal",
+    "rough",
+    "ao",
+    "disp"
+  ],
+  "normal": "OpenGL (Y+)",
+  "resolution": [
+    2048,
+    2048
+  ]
+}

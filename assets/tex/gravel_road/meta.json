@@ -1,0 +1,36 @@
+{
+  "id": "Ground069",
+  "name": "Ground 069",
+  "source": "ambientCG",
+  "url": "https://ambientcg.com/a/Ground069",
+  "license": "CC0 1.0",
+  "authors": [
+    "Lennart Demes (ambientCG)"
+  ],
+  "size_m": null,
+  "size_source": "not published by ambientCG; estimate by eye from stone size",
+  "method": "PBRPhotogrammetry",
+  "avg_srgb": [
+    151,
+    144,
+    124
+  ],
+  "avg_hex": "#97907c",
+  "avg_note": "average taken in linear light",
+  "maps": [
+    "color",
+    "normal",
+    "rough",
+    "ao",
+    "disp"
+  ],
+  "normal": "OpenGL (Y+)",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "size_m_estimate": [
+    2,
+    2
+  ]
+}

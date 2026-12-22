@@ -1,0 +1,34 @@
+{
+  "id": "stadium_limestone_gravel_floor",
+  "name": "Stadium Limestone Gravel Floor",
+  "source": "Poly Haven",
+  "url": "https://polyhaven.com/a/stadium_limestone_gravel_floor",
+  "license": "CC0 1.0",
+  "authors": [
+    "Dimitrios Savva"
+  ],
+  "size_m": [
+    2,
+    2
+  ],
+  "size_source": "polyhaven dimensions",
+  "avg_srgb": [
+    182,
+    165,
+    141
+  ],
+  "avg_hex": "#b6a58d",
+  "avg_note": "average taken in linear light",
+  "maps": [
+    "color",
+    "normal",
+    "rough",
+    "ao",
+    "disp"
+  ],
+  "normal": "OpenGL (Y+)",
+  "resolution": [
+    2048,
+    2048
+  ]
+}
